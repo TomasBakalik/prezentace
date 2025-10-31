@@ -1,0 +1,162 @@
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  line-height: 1.6;
+  color: #222;
+  background: #f3f6fa;
+}
+
+.obal {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 0 16px;
+}
+
+.hlavicka {
+  background: white;
+  border-bottom: 1px solid #ddd;
+  position: sticky;
+  top: 0;
+}
+
+.hlavicka-obsah {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+}
+
+.navigace {
+  margin: 8px 0;
+}
+
+.navigace a {
+  display: inline-block;
+  padding: 8px 10px;
+  margin-left: 6px;
+  color: #000;
+  text-decoration: none;
+  border-radius: 6px;
+}
+
+.navigace a:hover {
+  background: #eef7ff;
+  color: #000;
+}
+
+.sekce {
+  padding: 28px 0;
+  border-bottom: 1px solid #e5e5e5;
+  background: white;
+}
+
+.sekce:last-of-type {
+  border-bottom: none;
+}
+
+.uvod {
+  text-align: center;
+}
+
+.nadpis {
+  margin: 18px 0 8px 0;
+  font-size: 34px;
+}
+
+.podnadpis {
+  max-width: 760px;
+  margin: 0 auto 16px auto;
+}
+
+.podnadpis strong {
+  color: #33BDFF;
+}
+
+.fotka {
+  width: 360px;
+  height: auto;
+  object-fit: cover;
+  border-radius: 8px;
+  border: 3px solid #33BDFF;
+  margin: 12px auto 0 auto;
+}
+
+.rozdelit {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 16px;
+  align-items: stretch;
+}
+
+.sloupec-text {
+  display: block;
+  height: 100%;
+}
+
+.konicky h2 {
+  border-left: 6px solid #33BDFF;
+  padding-left: 8px;
+  margin-top: 0;
+}
+
+.seznam {
+  display: grid;
+  grid-template-rows: repeat(3, 1fr);
+  gap: 12px;
+  height: 100%;
+  margin: 0;
+  padding-left: 18px;
+}
+
+.seznam li strong {
+  color: #33BDFF;
+}
+
+.sloupec-obrazek {
+  display: flex;
+}
+
+.sloupec-obrazek img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.vzdelani h2,
+.portfolio h2 {
+  border-left: 6px solid #33BDFF;
+  padding-left: 8px;
+  margin-top: 0;
+}
+
+.tlacitko {
+  display: inline-block;
+  background: #33BDFF;
+  color: #003247;
+  padding: 10px 14px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.tlacitko:hover {
+  filter: brightness(1.05);
+}
+
+.paticka {
+  background: #fff;
+  text-align: center;
+  padding-top: 18px;
+}
+
+.maly-text {
+  font-size: 13px;
+  color: #666;
+}
+
+@media (min-width: 760px) {
+  .rozdelit {
+    grid-template-columns: 1fr 1fr;
+  }
+}
